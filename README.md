@@ -1,1 +1,0 @@
-# boton-copiar-alias
